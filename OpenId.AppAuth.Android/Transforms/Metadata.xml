@@ -1,0 +1,28 @@
+﻿<metadata>
+  <!--
+  This sample removes the class: android.support.v4.content.AsyncTaskLoader.LoadTask:
+  <remove-node path="/api/package[@name='android.support.v4.content']/class[@name='AsyncTaskLoader.LoadTask']" />
+  
+  This sample removes the method: android.support.v4.content.CursorLoader.loadInBackground:
+  <remove-node path="/api/package[@name='android.support.v4.content']/class[@name='CursorLoader']/method[@name='loadInBackground']" />
+  -->
+  <!-- Hide "private" Property fields -->
+  <remove-node path="/api/package[@name='net.openid.appauth']/class[@name='AuthorizationRequest']/field[@name='claimsLocales']" />
+  <remove-node path="/api/package[@name='net.openid.appauth']/class[@name='AuthorizationRequest']/field[@name='display']" />
+  <remove-node path="/api/package[@name='net.openid.appauth']/class[@name='AuthorizationRequest']/field[@name='prompt']" />
+  <remove-node path="/api/package[@name='net.openid.appauth']/class[@name='AuthorizationRequest']/field[@name='responseMode']" />
+  <remove-node path="/api/package[@name='net.openid.appauth']/class[@name='AuthorizationRequest']/field[@name='scope']" />
+  <remove-node path="/api/package[@name='net.openid.appauth']/class[@name='AuthorizationRequest']/field[@name='state']" />
+  <remove-node path="/api/package[@name='net.openid.appauth']/class[@name='AuthorizationRequest']/field[@name='uiLocales']" />
+  <remove-node path="/api/package[@name='net.openid.appauth']/class[@name='AuthorizationResponse']/field[@name='state']" />
+  <remove-node path="/api/package[@name='net.openid.appauth']/class[@name='EndSessionRequest']/field[@name='state']" />
+  <remove-node path="/api/package[@name='net.openid.appauth']/class[@name='EndSessionRequest']/field[@name='uiLocales']" />
+  <remove-node path="/api/package[@name='net.openid.appauth']/class[@name='EndSessionResponse']/field[@name='state']" />
+
+  <attr path="/api/package[@name='net.openid.appauth']/class[@name='AuthorizationService']/method[@name='dispose']" name="visibility">protected</attr>
+
+  <attr path="/api/package[@name='net.openid.appauth']" name="managedName">OpenId.AppAuth</attr>
+  <attr path="/api/package[@name='net.openid.appauth.browser']" name="managedName">OpenId.AppAuth.Browser</attr>
+  <attr path="/api/package[@name='net.openid.appauth.connectivity']" name="managedName">OpenId.AppAuth.Connectivity</attr>
+  <attr path="/api/package[@name='net.openid.appauth.internal']" name="managedName">OpenId.AppAuth.Internal</attr>
+</metadata>

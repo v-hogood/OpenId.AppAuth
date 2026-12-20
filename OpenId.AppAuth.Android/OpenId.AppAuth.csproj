@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-android</TargetFramework>
+    <SupportedOSPlatformVersion>24</SupportedOSPlatformVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PackageId>OpenId.AppAuth.Android</PackageId>
+    <PackageVersion>0.11.1</PackageVersion>
+    <Authors>Howard Good</Authors>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <Owners>https://www.nuget.org/profiles/v-hogood</Owners>
+    <RepositoryUrl>https://github.com/openid/AppAuth-Android</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/v-hogood/OpenId.AppAuth</PackageProjectUrl>
+    <Summary>Android .NET bindings for OpenId.AppAuth Library.</Summary>
+    <PackageTags>maui xamarin android openid appauth</PackageTags>
+    <Title>OpenId.AppAuth.Android</Title>
+    <Description>Android .NET bindings for OpenId.AppAuth Library.</Description>
+    <NoWarn>CS0108;CS0109;CS0114</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Xamarin.AndroidX.AppCompat" Version="1.8.0" />
+    <PackageReference Include="Xamarin.AndroidX.Browser" Version="1.10.0.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="LICENSE" Pack="true" PackagePath="" />
+    <AndroidMavenLibrary Include="net.openid:appauth" Version="0.11.1" Repository="Central" VerifyDependencies="false" />
+  </ItemGroup>
+  <Target Name="DownloadFile" BeforeTargets="BeforeBuild">
+    <DownloadFile SourceUrl="https://raw.githubusercontent.com/openid/AppAuth-Android/refs/heads/master/LICENSE" DestinationFolder="." />
+  </Target>
+</Project>
