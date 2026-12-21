@@ -15,6 +15,7 @@
     <PackageTags>maui xamarin android openid appauth</PackageTags>
     <Title>OpenId.AppAuth.Android</Title>
     <Description>Android .NET bindings for OpenId.AppAuth Library.</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
     <NoWarn>CS0108;CS0109</NoWarn>
   </PropertyGroup>
   <ItemGroup>
@@ -23,6 +24,7 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="LICENSE" Pack="true" PackagePath="" />
+    <None Include="README.md" Pack="true" PackagePath="" />
     <AndroidMavenLibrary Include="net.openid:appauth" Version="0.11.1" Repository="Central" VerifyDependencies="false" />
   </ItemGroup>
   <Target Name="DownloadFile" BeforeTargets="BeforeBuild">
