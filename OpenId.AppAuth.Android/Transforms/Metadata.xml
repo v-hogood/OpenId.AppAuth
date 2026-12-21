@@ -19,7 +19,7 @@
   <remove-node path="/api/package[@name='net.openid.appauth']/class[@name='EndSessionRequest']/field[@name='uiLocales']" />
   <remove-node path="/api/package[@name='net.openid.appauth']/class[@name='EndSessionResponse']/field[@name='state']" />
 
-  <attr path="/api/package[@name='net.openid.appauth']/class[@name='AuthorizationService']/method[@name='dispose']" name="visibility">protected</attr>
+  <attr path="/api/package[@name='net.openid.appauth']/class[@name='RedirectUriReceiverActivity']/method[@name='onCreate']" name="visibility">protected</attr>
 
   <attr path="/api/package[@name='net.openid.appauth']" name="managedName">OpenId.AppAuth</attr>
   <attr path="/api/package[@name='net.openid.appauth.browser']" name="managedName">OpenId.AppAuth.Browser</attr>

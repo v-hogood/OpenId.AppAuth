@@ -15,7 +15,7 @@
     <PackageTags>maui xamarin android openid appauth</PackageTags>
     <Title>OpenId.AppAuth.Android</Title>
     <Description>Android .NET bindings for OpenId.AppAuth Library.</Description>
-    <NoWarn>CS0108;CS0109;CS0114</NoWarn>
+    <NoWarn>CS0108;CS0109</NoWarn>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Xamarin.AndroidX.AppCompat" Version="1.8.0" />
